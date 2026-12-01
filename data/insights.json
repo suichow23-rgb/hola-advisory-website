@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-30T06:36:56.5297176+00:00",
+  "updatedAt": "2026-12-01T01:15:20.8884304+00:00",
   "items": [
+    {
+      "category": "Vietnam Economy",
+      "title": "Hanoi’s economic growth expected to surpass 10% in 2026",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/hanoi-s-economic-growth-expected-to-surpass-10-in-2026-5150655.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar slips against dong on black market",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html"
+    },
     {
       "category": "Consumer Demand",
       "title": "Ho Chi Minh City rolls out year-end activities to stimulate consumer spending",
@@ -23,25 +37,11 @@
       "url": "https://e.vnexpress.net/news/business/markets/dollar-edges-up-against-dong-on-black-market-5149145.html"
     },
     {
-      "category": "Infrastructure",
-      "title": "HCMC seeks Singapore investment in three strategic infrastructure areas",
-      "summary": "Infrastructure movement can affect office, retail, logistics, industrial, and property-entry decisions for new Vietnam entrants.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/hcmc-seeks-singapore-investment-in-three-strategic-infrastructure-areas-5149767.html"
-    },
-    {
       "category": "Investment",
       "title": "Vietnam Investment Review - VIR",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam-Australia Economic Partnership Ministerial Conference convenes a fifth time",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnam-australia-economic-partnership-ministerial-conference-convenes-a-fifth-time-166153.html"
     }
   ]
 }
