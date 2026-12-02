@@ -1,40 +1,33 @@
 {
-  "updatedAt": "2026-12-01T01:15:20.8884304+00:00",
+  "updatedAt": "2026-12-02T10:16:00.5134899+00:00",
   "items": [
     {
-      "category": "Vietnam Economy",
-      "title": "Hanoi’s economic growth expected to surpass 10% in 2026",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "category": "Investment",
+      "title": "US dollar hits over three-month high against Vietnamese dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/hanoi-s-economic-growth-expected-to-surpass-10-in-2026-5150655.html"
+      "url": "https://e.vnexpress.net/news/business/markets/us-dollar-hits-over-three-month-high-against-vietnamese-dong-5151410.html"
     },
     {
       "category": "Investment",
-      "title": "Dollar slips against dong on black market",
+      "title": "Vietnam-Singapore Industrial Park attracts $32B in investment over 30 years",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html"
-    },
-    {
-      "category": "Consumer Demand",
-      "title": "Ho Chi Minh City rolls out year-end activities to stimulate consumer spending",
-      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/ho-chi-minh-city-rolls-out-year-end-activities-to-stimulate-consumer-spending-5150052.html"
+      "url": "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-attracts-32b-in-investment-over-30-years-5151088.html"
     },
     {
       "category": "Investment",
-      "title": "Moody’s raises Vietnam’s credit rating to one notch below investment grade",
+      "title": "Dollar rebounds to 7-week high against dong",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/moody-s-raises-vietnam-s-credit-rating-to-one-notch-below-investment-grade-5149915.html"
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-rebounds-to-7-week-high-against-dong-5150937.html"
     },
     {
       "category": "Investment",
-      "title": "Dollar edges up against dong on black market",
+      "title": "HCMC sees opportunity to regain double-digit growth momentum",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-edges-up-against-dong-on-black-market-5149145.html"
+      "url": "https://e.vnexpress.net/news/business/hcmc-sees-opportunity-to-regain-double-digit-growth-momentum-5150590.html"
     },
     {
       "category": "Investment",
@@ -42,6 +35,13 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/"
+    },
+    {
+      "category": "Vietnam Economy",
+      "title": "Vietnam collects $9.2 billion in e-commerce tax revenue by October",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/vietnam-collects-92-billion-in-e-commerce-tax-revenue-by-october-166326.html"
     }
   ]
 }
