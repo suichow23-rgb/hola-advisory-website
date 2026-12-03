@@ -1,33 +1,26 @@
 {
-  "updatedAt": "2026-12-02T10:16:00.5134899+00:00",
+  "updatedAt": "2026-12-03T14:36:08.8678170+00:00",
   "items": [
+    {
+      "category": "Finance / Markets",
+      "title": "Techcombank shareholders approve plan to establish bank at Vietnam International Financial Center",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/techcombank-shareholders-approve-plan-to-establish-bank-at-vietnam-international-financial-center-5151950.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar hits record high against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-hits-record-high-against-dong-5151868.html"
+    },
     {
       "category": "Investment",
       "title": "US dollar hits over three-month high against Vietnamese dong",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/markets/us-dollar-hits-over-three-month-high-against-vietnamese-dong-5151410.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Vietnam-Singapore Industrial Park attracts $32B in investment over 30 years",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-attracts-32b-in-investment-over-30-years-5151088.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar rebounds to 7-week high against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-rebounds-to-7-week-high-against-dong-5150937.html"
-    },
-    {
-      "category": "Investment",
-      "title": "HCMC sees opportunity to regain double-digit growth momentum",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/hcmc-sees-opportunity-to-regain-double-digit-growth-momentum-5150590.html"
     },
     {
       "category": "Investment",
@@ -42,6 +35,13 @@
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/vietnam-collects-92-billion-in-e-commerce-tax-revenue-by-october-166326.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Investor confidence and deeper capital markets key to unlocking Vietnam",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/investor-confidence-and-deeper-capital-markets-key-to-unlocking-vietnams-ma-potential-166470.html"
     }
   ]
 }
