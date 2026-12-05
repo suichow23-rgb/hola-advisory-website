@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-05T06:23:16.2319307+00:00",
+  "updatedAt": "2026-12-05T19:57:10.2421067+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Hundreds of cars and motorbikes await test drivers at Vietnam",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar advances against dong on black market",
@@ -35,13 +42,6 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnamese businesses gear up for year-end shopping season",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnamese-businesses-gear-up-for-year-end-shopping-season-166642.html"
     }
   ]
 }
