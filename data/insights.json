@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T01:25:10.9479858+00:00",
+  "updatedAt": "2026-12-08T23:11:52.0316594+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar drops 0.11% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-11-against-dong-5153595.html"
+    },
+    {
+      "category": "Vietnam Economy",
+      "title": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar weakens 0.3% against dong",
@@ -17,13 +31,6 @@
     },
     {
       "category": "Investment",
-      "title": "Hundreds of cars and motorbikes await test drivers at Vietnam",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html"
-    },
-    {
-      "category": "Investment",
       "title": "Vietnam Investment Review - VIR",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
@@ -31,17 +38,10 @@
     },
     {
       "category": "Vietnam Economy",
-      "title": "J-POWER to acquire stake in rooftop solar power\r\ncompany in Vietnam",
+      "title": "Tax authorities seek diplomatic support on overseas Vietnamese exit suspension rules",
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/j-power-to-acquire-stake-in-rooftop-solar-power-company-in-vietnam-166653.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam charts path to $1 trillion economy",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnam-charts-path-to-1-trillion-economy-166743.html"
+      "url": "https://vir.com.vn/tax-authorities-seek-diplomatic-support-on-overseas-vietnamese-exit-suspension-rules-166830.html"
     }
   ]
 }
