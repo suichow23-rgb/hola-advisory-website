@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T23:11:52.0316594+00:00",
+  "updatedAt": "2026-12-09T10:00:01.7684832+00:00",
   "items": [
+    {
+      "category": "Vietnam Economy",
+      "title": "Vietnam, US wrap up reciprocal trade negotiations",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar slides against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-slides-against-dong-5154125.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar drops 0.11% against dong",
@@ -17,20 +31,6 @@
     },
     {
       "category": "Investment",
-      "title": "Dollar weakens 0.3% against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-weakens-0-3-against-dong-5153271.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Vietnam’s billionaire count falls to seven as Masan chairman Nguyen Dang Quang drops off Forbes list",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/billionaires/vietnam-s-billionaire-count-falls-to-seven-as-masan-chairman-nguyen-dang-quang-drops-off-forbes-list-5153248.html"
-    },
-    {
-      "category": "Investment",
       "title": "Vietnam Investment Review - VIR",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
@@ -38,10 +38,10 @@
     },
     {
       "category": "Vietnam Economy",
-      "title": "Tax authorities seek diplomatic support on overseas Vietnamese exit suspension rules",
+      "title": "SABECO wins two awards at Vietnam Listed Company Awards 2026",
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/tax-authorities-seek-diplomatic-support-on-overseas-vietnamese-exit-suspension-rules-166830.html"
+      "url": "https://vir.com.vn/sabeco-wins-two-awards-at-vietnam-listed-company-awards-2026-166913.html"
     }
   ]
 }
