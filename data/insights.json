@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-10T02:30:55.2298348+00:00",
+  "updatedAt": "2026-12-11T05:24:41.5540647+00:00",
   "items": [
+    {
+      "category": "Vietnam Economy",
+      "title": "Tax-related exit bans worry overseas Vietnamese planning Tet trips home",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/tax-related-exit-bans-worry-overseas-vietnamese-planning-tet-trips-home-5154696.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar inches down 0.04% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-inches-down-0-04-against-dong-5154577.html"
+    },
     {
       "category": "Finance / Markets",
       "title": "World Bank, ADB lift Vietnam",
@@ -17,31 +31,17 @@
     },
     {
       "category": "Investment",
-      "title": "Dollar slides against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-slides-against-dong-5154125.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar drops 0.11% against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-11-against-dong-5153595.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html"
-    },
-    {
-      "category": "Investment",
       "title": "Vietnam Investment Review - VIR",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/"
+    },
+    {
+      "category": "Investment",
+      "title": "Japan, Ho Chi Minh City dialogue to boost investment",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/japan-ho-chi-minh-city-dialogue-to-boost-investment-167014.html"
     }
   ]
 }
