@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-13T03:59:08.8816479+00:00",
+  "updatedAt": "2026-12-14T03:23:08.7051478+00:00",
   "items": [
+    {
+      "category": "Consumer Demand",
+      "title": "Thai giant Central Retail posts $1B Vietnam revenue in 9 months",
+      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/companies/thai-giant-central-retail-posts-1b-vietnam-revenue-in-9-months-5155631.html"
+    },
     {
       "category": "Vietnam Economy",
       "title": "US to sign trade deal with Vietnam next week",
@@ -35,13 +42,6 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-over-dong-5154995.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Tax-related exit bans worry overseas Vietnamese planning Tet trips home",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/tax-related-exit-bans-worry-overseas-vietnamese-planning-tet-trips-home-5154696.html"
     }
   ]
 }
