@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-14T03:23:08.7051478+00:00",
+  "updatedAt": "2026-12-15T09:35:39.8845655+00:00",
   "items": [
     {
+      "category": "Investment",
+      "title": "Dollar gains 0.08% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-08-against-dong-5156314.html"
+    },
+    {
       "category": "Consumer Demand",
-      "title": "Thai giant Central Retail posts $1B Vietnam revenue in 9 months",
+      "title": "Japan’s largest retailer Aeon set to double Vietnam investment to $4B",
       "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/companies/thai-giant-central-retail-posts-1b-vietnam-revenue-in-9-months-5155631.html"
+      "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html"
+    },
+    {
+      "category": "Finance / Markets",
+      "title": "US President Donald Trump calls trade agreement with Vietnam ‘gold standard’",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-calls-trade-agreement-with-vietnam-gold-standard-5156259.html"
     },
     {
       "category": "Vietnam Economy",
-      "title": "US to sign trade deal with Vietnam next week",
+      "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html"
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
     },
     {
       "category": "Investment",
-      "title": "Thai investors fetch $1.69B in dividends from Vietnamese companies",
+      "title": "Dollar dips against dong",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/companies/thai-investors-fetch-1-69b-in-dividends-from-vietnamese-companies-5154944.html"
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5155911.html"
     },
     {
       "category": "Investment",
-      "title": "Dollar inches up 0.38% against dong on black market",
+      "title": "Vietnamese airlines sign multibillion-dollar deals for US jets",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-inches-up-0-38-against-dong-on-black-market-5155373.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam tightens fruit import checks as mandarins, strawberries breach pesticide safety limits",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-tightens-fruit-import-checks-as-mandarins-strawberries-breach-pesticide-safety-limits-5155072.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar gains over dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-over-dong-5154995.html"
+      "url": "https://e.vnexpress.net/news/business/economy/vietnamese-airlines-sign-multibillion-dollar-deals-for-us-jets-5155978.html"
     }
   ]
 }
