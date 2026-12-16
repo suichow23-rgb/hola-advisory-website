@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-15T09:35:39.8845655+00:00",
+  "updatedAt": "2026-12-16T05:37:53.6689920+00:00",
   "items": [
+    {
+      "category": "Property",
+      "title": "Stavian Industrial Metal named among Vietnam",
+      "summary": "Property and real-estate movement can affect office, retail, industrial, and workspace-entry planning.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-30-outstanding-industrial-trade-and-service-enterprises-5155963.html"
+    },
+    {
+      "category": "Vietnam Economy",
+      "title": "Vietnam, US to sign reciprocal trade agreement ‘as soon as possible,’ PM says",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-to-sign-reciprocal-trade-agreement-as-soon-as-possible-pm-says-5156496.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar gains 0.08% against dong",
@@ -28,20 +42,6 @@
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar dips against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5155911.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Vietnamese airlines sign multibillion-dollar deals for US jets",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnamese-airlines-sign-multibillion-dollar-deals-for-us-jets-5155978.html"
     }
   ]
 }
