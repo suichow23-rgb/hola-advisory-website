@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-16T05:37:53.6689920+00:00",
+  "updatedAt": "2026-12-16T20:50:21.1092530+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar falls against dong on black market",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-falls-against-dong-on-black-market-5156778.html"
+    },
     {
       "category": "Property",
       "title": "Stavian Industrial Metal named among Vietnam",
@@ -30,18 +37,11 @@
       "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html"
     },
     {
-      "category": "Finance / Markets",
-      "title": "US President Donald Trump calls trade agreement with Vietnam ‘gold standard’",
-      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-calls-trade-agreement-with-vietnam-gold-standard-5156259.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
+      "category": "Investment",
+      "title": "Vietnam Investment Review - VIR",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/"
     }
   ]
 }
