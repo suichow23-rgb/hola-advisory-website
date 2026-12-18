@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-18T04:13:42.4959578+00:00",
+  "updatedAt": "2026-12-18T17:27:12.9681910+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar drops 0.23% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5157593.html"
+    },
     {
       "category": "Investment",
       "title": "HCMC pushes for investment in six industrial parks worth over $2B",
@@ -30,18 +37,11 @@
       "url": "https://vir.com.vn/"
     },
     {
-      "category": "Vietnam Economy",
-      "title": "Vietnam, US conclude negotiations on reciprocal trade agreement",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "category": "Investment",
+      "title": "Vietnam SuperPort: Exploring new terrain in green logistics",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnam-us-conclude-negotiations-on-reciprocal-trade-agreement-167284.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam, US move closer to implementing double taxation avoidance agreement",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnam-us-move-closer-to-implementing-double-taxation-avoidance-agreement-167310.html"
+      "url": "https://vir.com.vn/vietnam-superport-exploring-new-terrain-in-green-logistics-117747.html"
     }
   ]
 }
