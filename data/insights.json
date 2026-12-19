@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T04:08:21.8001903+00:00",
+  "updatedAt": "2026-12-19T16:37:20.5843899+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar strengthens against dong on black market",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-strengthens-against-dong-on-black-market-5157878.html"
+    },
+    {
+      "category": "Investment",
+      "title": "HCMC attracts record $22B in foreign investment",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar drops 0.23% against dong",
@@ -28,20 +42,6 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/"
-    },
-    {
-      "category": "Investment",
-      "title": "Vietnam SuperPort: Exploring new terrain in green logistics",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/vietnam-superport-exploring-new-terrain-in-green-logistics-117747.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Aitomatic brings advanced AI to Vietnam energy via PQPOC deal",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/aitomatic-brings-advanced-ai-to-vietnam-energy-via-pqpoc-deal-167309.html"
     }
   ]
 }
