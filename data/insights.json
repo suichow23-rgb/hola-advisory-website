@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21T04:19:35.0009105+00:00",
+  "updatedAt": "2026-12-21T20:51:31.0990022+00:00",
   "items": [
     {
-      "category": "Investment",
-      "title": "Dollar strengthens against dong on black market",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "category": "Finance / Markets",
+      "title": "Aeon Vietnam opens new supermarket in HCM",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-strengthens-against-dong-on-black-market-5157878.html"
+      "url": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html"
+    },
+    {
+      "category": "Infrastructure",
+      "title": "Vietnam trade projected to hit record $1.25 trillion this year",
+      "summary": "Infrastructure movement can affect office, retail, logistics, industrial, and property-entry decisions for new Vietnam entrants.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
     },
     {
       "category": "Investment",
-      "title": "HCMC attracts record $22B in foreign investment",
+      "title": "Dollar rises against dong",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar drops 0.23% against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5157593.html"
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5158448.html"
     },
     {
       "category": "Investment",
@@ -30,18 +30,18 @@
       "url": "https://vir.com.vn/"
     },
     {
+      "category": "Finance / Markets",
+      "title": "AEON Vietnam opens sixth Super Supermarket in Thao Dien",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/aeon-vietnam-opens-sixth-super-supermarket-in-thao-dien-167657.html"
+    },
+    {
       "category": "Investment",
       "title": "Vietnam SuperPort: Exploring new terrain in green logistics",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam Investment Review",
       "url": "https://vir.com.vn/vietnam-superport-exploring-new-terrain-in-green-logistics-117747.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Aitomatic brings advanced AI to Vietnam energy via PQPOC deal",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/aitomatic-brings-advanced-ai-to-vietnam-energy-via-pqpoc-deal-167309.html"
     }
   ]
 }
