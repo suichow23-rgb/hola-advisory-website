@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T05:46:38.4555121+00:00",
+  "updatedAt": "2026-12-22T18:50:35.1664193+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar drops 0.23% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5158960.html"
+    },
+    {
+      "category": "Vietnam Economy",
+      "title": "40 years of reforms: Vietnam’s rise from a food-deficit nation to the world’s 33rd-largest economy",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/40-years-of-reforms-vietnam-s-rise-from-a-food-deficit-nation-to-the-world-s-33rd-largest-economy-5158844.html"
+    },
     {
       "category": "Consumer Demand",
       "title": "Norton Park launches apartment sales in northern Ho Chi Minh City",
@@ -28,20 +42,6 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5158448.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Vietnam Investment Review - VIR",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/"
-    },
-    {
-      "category": "Consumer Demand",
-      "title": "TCP Vietnam named among top trade, services firms",
-      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
-      "sourceName": "Vietnam Investment Review",
-      "url": "https://vir.com.vn/tcp-vietnam-named-among-top-trade-services-firms-167721.html"
     }
   ]
 }
