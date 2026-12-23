@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-22T18:50:35.1664193+00:00",
+  "updatedAt": "2026-12-23T04:59:57.4426688+00:00",
   "items": [
+    {
+      "category": "Consumer Demand",
+      "title": "Chinese brands target urban consumers as they expand in Vietnam",
+      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/chinese-brands-target-urban-consumers-as-they-expand-in-vietnam-5158984.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar drops 0.23% against dong",
@@ -35,13 +42,6 @@
       "summary": "Infrastructure movement can affect office, retail, logistics, industrial, and property-entry decisions for new Vietnam entrants.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar rises against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5158448.html"
     }
   ]
 }
