@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T04:59:57.4426688+00:00",
+  "updatedAt": "2026-12-23T18:44:08.0915090+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar dips against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5159273.html"
+    },
     {
       "category": "Consumer Demand",
       "title": "Chinese brands target urban consumers as they expand in Vietnam",
@@ -35,13 +42,6 @@
       "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html"
-    },
-    {
-      "category": "Infrastructure",
-      "title": "Vietnam trade projected to hit record $1.25 trillion this year",
-      "summary": "Infrastructure movement can affect office, retail, logistics, industrial, and property-entry decisions for new Vietnam entrants.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
     }
   ]
 }
