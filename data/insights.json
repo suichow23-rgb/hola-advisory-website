@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:44:08.0915090+00:00",
+  "updatedAt": "2026-12-24T05:07:26.4653279+00:00",
   "items": [
     {
       "category": "Investment",
@@ -30,18 +30,18 @@
       "url": "https://e.vnexpress.net/news/business/economy/40-years-of-reforms-vietnam-s-rise-from-a-food-deficit-nation-to-the-world-s-33rd-largest-economy-5158844.html"
     },
     {
-      "category": "Consumer Demand",
-      "title": "Norton Park launches apartment sales in northern Ho Chi Minh City",
-      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/norton-park-launches-apartment-sales-in-northern-ho-chi-minh-city-5158613.html"
+      "category": "Investment",
+      "title": "Vietnam Investment Review - VIR",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/"
     },
     {
-      "category": "Finance / Markets",
-      "title": "Aeon Vietnam opens new supermarket in HCM",
-      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html"
+      "category": "Investment",
+      "title": "Vietnam SuperPort: Exploring new terrain in green logistics",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/vietnam-superport-exploring-new-terrain-in-green-logistics-117747.html"
     }
   ]
 }
