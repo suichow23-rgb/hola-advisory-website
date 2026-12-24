@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T05:07:26.4653279+00:00",
+  "updatedAt": "2026-12-24T18:22:49.4980240+00:00",
   "items": [
+    {
+      "category": "Vietnam Economy",
+      "title": "Vietnam eases travel restrictions on tax debtors",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-eases-travel-restrictions-on-tax-debtors-5159812.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar slips 0.23% against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-slips-0-23-against-dong-5159683.html"
+    },
     {
       "category": "Investment",
       "title": "Dollar dips against dong",
@@ -14,20 +28,6 @@
       "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/chinese-brands-target-urban-consumers-as-they-expand-in-vietnam-5158984.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar drops 0.23% against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5158960.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "40 years of reforms: Vietnam’s rise from a food-deficit nation to the world’s 33rd-largest economy",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/40-years-of-reforms-vietnam-s-rise-from-a-food-deficit-nation-to-the-world-s-33rd-largest-economy-5158844.html"
     },
     {
       "category": "Investment",
