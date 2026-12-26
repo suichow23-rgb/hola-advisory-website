@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T18:24:14.9277663+00:00",
+  "updatedAt": "2026-12-26T04:51:22.9332441+00:00",
   "items": [
+    {
+      "type": "sale",
+      "category": "Business For Sale",
+      "title": "Successful Established Coworking, Cafe, And Rooftop Spa",
+      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
+      "location": "Vietnam",
+      "price": "Check source",
+      "sourceName": "BusinessesForSale Vietnam",
+      "url": "https://www.businessesforsale.com/successful-established-coworking-cafe-and-rooftop-spa.aspx",
+      "verificationStatus": "Public source only"
+    },
+    {
+      "type": "sale",
+      "category": "Business For Sale",
+      "title": "Contact seller of Successful Established Coworking, Cafe, And Rooftop Spa",
+      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
+      "location": "Vietnam",
+      "price": "Check source",
+      "sourceName": "BusinessesForSale Vietnam",
+      "url": "https://www.businessesforsale.com/successful-established-coworking-cafe-and-rooftop-spa/contact",
+      "verificationStatus": "Public source only"
+    },
     {
       "type": "sale",
       "category": "Business For Sale",
@@ -43,28 +65,6 @@
       "price": "Check source",
       "sourceName": "BusinessesForSale Vietnam",
       "url": "https://www.businessesforsale.com/beachside-hotel-for-sale-khanh-hoa-vietnam/contact",
-      "verificationStatus": "Public source only"
-    },
-    {
-      "type": "sale",
-      "category": "Business For Sale",
-      "title": "Successful Established Coworking, Cafe, And Rooftop Spa",
-      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
-      "location": "Vietnam",
-      "price": "Check source",
-      "sourceName": "BusinessesForSale Vietnam",
-      "url": "https://www.businessesforsale.com/successful-established-coworking-cafe-and-rooftop-spa.aspx",
-      "verificationStatus": "Public source only"
-    },
-    {
-      "type": "sale",
-      "category": "Business For Sale",
-      "title": "Contact seller of Successful Established Coworking, Cafe, And Rooftop Spa",
-      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
-      "location": "Vietnam",
-      "price": "Check source",
-      "sourceName": "BusinessesForSale Vietnam",
-      "url": "https://www.businessesforsale.com/successful-established-coworking-cafe-and-rooftop-spa/contact",
       "verificationStatus": "Public source only"
     },
     {
