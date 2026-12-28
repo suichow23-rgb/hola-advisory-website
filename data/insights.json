@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-27T17:50:01.9486033+00:00",
+  "updatedAt": "2026-12-28T05:01:23.8546928+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html"
+    },
     {
       "category": "Finance / Markets",
       "title": "Vietnam central bank injects up to $942M through fresh $1B FX swap",
@@ -35,13 +42,6 @@
       "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar weakens against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-weakens-against-dong-5160091.html"
     }
   ]
 }
