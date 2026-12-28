@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-28T05:01:23.8546928+00:00",
+  "updatedAt": "2026-12-28T22:01:42.7758349+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar slides against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-slides-against-dong-5160994.html"
+    },
     {
       "category": "Investment",
       "title": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
@@ -35,13 +42,6 @@
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Five checks for importers sourcing halal rice from Vietnam",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html"
     }
   ]
 }
