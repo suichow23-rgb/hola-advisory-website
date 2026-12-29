@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-28T22:01:44.5279792+00:00",
+  "updatedAt": "2026-12-29T06:09:32.5970473+00:00",
   "items": [
+    {
+      "type": "sale",
+      "category": "Business For Sale",
+      "title": "Beachside Hotel for Sale – Khanh Hoa, Vietnam",
+      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
+      "location": "Vietnam",
+      "price": "Check source",
+      "sourceName": "BusinessesForSale Vietnam",
+      "url": "https://www.businessesforsale.com/beachside-hotel-for-sale-khanh-hoa-vietnam.aspx",
+      "verificationStatus": "Public source only"
+    },
+    {
+      "type": "sale",
+      "category": "Business For Sale",
+      "title": "Contact seller of Beachside Hotel for Sale – Khanh Hoa, Vietnam",
+      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
+      "location": "Vietnam",
+      "price": "Check source",
+      "sourceName": "BusinessesForSale Vietnam",
+      "url": "https://www.businessesforsale.com/beachside-hotel-for-sale-khanh-hoa-vietnam/contact",
+      "verificationStatus": "Public source only"
+    },
     {
       "type": "sale",
       "category": "Business For Sale",
@@ -43,28 +65,6 @@
       "price": "Check source",
       "sourceName": "BusinessesForSale Vietnam",
       "url": "https://www.businessesforsale.com/draft-beer-and-alcoholic-beverages-shop-in-vietnam/contact",
-      "verificationStatus": "Public source only"
-    },
-    {
-      "type": "sale",
-      "category": "Business For Sale",
-      "title": "Beachside Hotel for Sale – Khanh Hoa, Vietnam",
-      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
-      "location": "Vietnam",
-      "price": "Check source",
-      "sourceName": "BusinessesForSale Vietnam",
-      "url": "https://www.businessesforsale.com/beachside-hotel-for-sale-khanh-hoa-vietnam.aspx",
-      "verificationStatus": "Public source only"
-    },
-    {
-      "type": "sale",
-      "category": "Business For Sale",
-      "title": "Contact seller of Beachside Hotel for Sale – Khanh Hoa, Vietnam",
-      "summary": "Automatically discovered public lead. Verify seller identity, financials, ownership, availability, and terms before presenting to any buyer.",
-      "location": "Vietnam",
-      "price": "Check source",
-      "sourceName": "BusinessesForSale Vietnam",
-      "url": "https://www.businessesforsale.com/beachside-hotel-for-sale-khanh-hoa-vietnam/contact",
       "verificationStatus": "Public source only"
     },
     {
