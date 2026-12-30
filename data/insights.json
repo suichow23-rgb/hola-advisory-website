@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-29T19:40:22.5410077+00:00",
+  "updatedAt": "2026-12-30T05:14:50.8101151+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar rises against dong",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Vinamilk CEO Mai Kieu Lien steps down after 34 years at helm of Vietnam’s largest dairy company",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/companies/vinamilk-ceo-mai-kieu-lien-steps-down-after-34-years-at-helm-of-vietnam-s-largest-dairy-company-5161608.html"
+    },
     {
       "category": "Vietnam Economy",
       "title": "Vietnam handles over 152,000 smuggling, trade fraud, counterfeit goods cases in 2026",
@@ -23,25 +37,11 @@
       "url": "https://e.vnexpress.net/news/business/markets/dollar-slides-against-dong-5160994.html"
     },
     {
-      "category": "Investment",
-      "title": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html"
-    },
-    {
-      "category": "Finance / Markets",
-      "title": "Vietnam central bank injects up to $942M through fresh $1B FX swap",
-      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-central-bank-injects-up-to-942m-through-fresh-1b-fx-swap-5160695.html"
-    },
-    {
-      "category": "Finance / Markets",
-      "title": "Vietnam Gold Star Awards honour outstanding Vietnamese brands",
-      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "category": "Consumer Demand",
+      "title": "HCM City producers, retailers gear up for 2027 Tết season",
+      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
       "sourceName": "Vietnam News Economy",
-      "url": "https://vietnamnews.vn/economy/1807532/vietnam-gold-star-awards-honour-outstanding-vietnamese-brands.html"
+      "url": "https://vietnamnews.vn/economy/1807510/hcm-city-producers-retailers-gear-up-for-2027-tet-season.html"
     }
   ]
 }
