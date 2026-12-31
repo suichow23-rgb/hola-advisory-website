@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-30T19:07:18.9720127+00:00",
+  "updatedAt": "2026-12-31T05:17:51.2956178+00:00",
   "items": [
+    {
+      "category": "Finance / Markets",
+      "title": "Vietnam gold prices end year with 12.9% drop",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/vietnam-gold-prices-end-year-with-12-9-drop-5162213.html"
+    },
+    {
+      "category": "Investment",
+      "title": "Dollar edges down against dong in 2026",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-edges-down-against-dong-in-2026-5162239.html"
+    },
+    {
+      "category": "Finance / Markets",
+      "title": "Masan High-Tech Materials named among top 100 brands at Vietnam Gold Star Awards",
+      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/masan-high-tech-materials-named-among-top-100-brands-at-vietnam-gold-star-awards-5161891.html"
+    },
     {
       "category": "Property",
       "title": "Stavian Industrial Metal named among Vietnam",
@@ -9,39 +30,18 @@
       "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html"
     },
     {
+      "category": "Vietnam Economy",
+      "title": "Vietnamese furniture exporters adapt to US color trends for 2027",
+      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html"
+    },
+    {
       "category": "Investment",
       "title": "Dollar rises against dong",
       "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "VnExpress International Business",
       "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Vinamilk CEO Mai Kieu Lien steps down after 34 years at helm of Vietnam’s largest dairy company",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/companies/vinamilk-ceo-mai-kieu-lien-steps-down-after-34-years-at-helm-of-vietnam-s-largest-dairy-company-5161608.html"
-    },
-    {
-      "category": "Vietnam Economy",
-      "title": "Vietnam handles over 152,000 smuggling, trade fraud, counterfeit goods cases in 2026",
-      "summary": "Vietnam economic news selected for business owners considering market entry, partnerships, or local setup.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/economy/vietnam-handles-over-152-000-smuggling-trade-fraud-counterfeit-goods-cases-in-2026-5161140.html"
-    },
-    {
-      "category": "Investment",
-      "title": "Dollar gains 0.04% against dong",
-      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-04-against-dong-5161340.html"
-    },
-    {
-      "category": "Consumer Demand",
-      "title": "HCM City producers, retailers gear up for 2027 Tết season",
-      "summary": "Consumer and service-sector signals help foreign brands judge whether Vietnam is worth testing city by city.",
-      "sourceName": "Vietnam News Economy",
-      "url": "https://vietnamnews.vn/economy/1807510/hcm-city-producers-retailers-gear-up-for-2027-tet-season.html"
     }
   ]
 }
