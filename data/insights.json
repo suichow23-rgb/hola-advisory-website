@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2027-01-02T05:04:58.9830067+00:00",
+  "updatedAt": "2027-01-02T17:56:37.4282652+00:00",
   "items": [
+    {
+      "category": "Investment",
+      "title": "Dollar up against dong on black market",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
+      "sourceName": "VnExpress International Business",
+      "url": "https://e.vnexpress.net/news/business/markets/dollar-up-against-dong-on-black-market-5162809.html"
+    },
     {
       "category": "Consumer Demand",
       "title": "Vietnam’s auto industry in 2026: record car sales as EVs gain ground",
@@ -30,18 +37,11 @@
       "url": "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html"
     },
     {
-      "category": "Finance / Markets",
-      "title": "Masan High-Tech Materials named among top 100 brands at Vietnam Gold Star Awards",
-      "summary": "Finance and market headlines help owners track confidence, currency pressure, consumer sentiment, and timing risk.",
-      "sourceName": "VnExpress International Business",
-      "url": "https://e.vnexpress.net/news/business/masan-high-tech-materials-named-among-top-100-brands-at-vietnam-gold-star-awards-5161891.html"
-    },
-    {
-      "category": "Infrastructure",
-      "title": "Vietnam Airlines welcomes first passengers of 2027 at 10 airports",
-      "summary": "Infrastructure movement can affect office, retail, logistics, industrial, and property-entry decisions for new Vietnam entrants.",
+      "category": "Investment",
+      "title": "Vietnamese airlines avoid Israeli and Iranian airspace",
+      "summary": "Investment activity is a useful signal for sectors attracting capital, partners, suppliers, and business-support demand.",
       "sourceName": "Vietnam News Economy",
-      "url": "https://vietnamnews.vn/economy/1807676/vietnam-airlines-welcomes-first-passengers-of-2027-at-10-airports.html"
+      "url": "https://vietnamnews.vn/economy/1807697/vietnamese-airlines-avoid-israeli-and-iranian-airspace.html"
     }
   ]
 }
